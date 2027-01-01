@@ -1,0 +1,56 @@
+:root {
+    --cream: #fff8e1;
+    --ink: #1f2f46;
+    --blue: #2f5f85;
+    --periwinkle: #a9bdf0;
+}
+
+body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family:Georgia, serif;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: var(--blue)
+    font-size: 3.5rem;
+    line-height: 1.1;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+a {
+    color: var(--blue);
+}
+
+a:hover {
+    background: var(--periwinkle)
+    color: var(--ink);
+}
+
+.trail-word {
+  position: fixed;
+  color: var(--blue);
+  font-style: italic;
+  pointer-events: none;
+  z-index: -1;
+  animation: float-away 1s ease-out forwards;
+}
+
+@keyframes float-away {
+  from { opacity: 0.8; }
+  to { opacity: 0; transform: translateY(-40px); }
+}
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .trail-word {
+    display: none;
+  }
+}
